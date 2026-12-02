@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Proportio — Rapports, taux et proportions, 2e secondaire</title>
+  <meta name="description" content="Séries d'exercices sur les rapports, les taux, les proportions et les figures semblables (PFEQ, 2e secondaire), avec rétroaction immédiate et démarche détaillée.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="lib/katex/katex.min.css">
+  <link rel="stylesheet" href="css/style.css?v=2026-12-01.1">
+  <script defer src="lib/katex/katex.min.js"></script>
+</head>
+<body data-view="login">
+  <a class="saut" href="#app">Aller au contenu</a>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"><i>a</i>:<i>b</i></span>
+      <span class="brand-text"><b id="appName">Proportio</b><small id="appSub">Rapports, taux et proportions — 2e secondaire</small></span>
+    </div>
+    <div class="top-right">
+      <span class="entete-stats" id="enteteStats" hidden><span class="pastille" id="pastilleSerie" title="Jours consécutifs de pratique"></span><span class="pastille" id="pastilleNiveau"></span></span>
+      <span id="studentBadge" class="badge" hidden></span>
+      <span id="syncStatus" class="sync" role="status" aria-live="polite"></span>
+      <button class="btn-icone" id="btnLecture" aria-pressed="false" title="Lecture facilitée (texte plus grand et espacé)" aria-label="Lecture facilitée">Aa</button>
+      <button class="btn-icone" id="btnTheme" title="Mode clair / sombre">🌙</button>
+      <nav id="studentNav" class="topnav" hidden>
+        <button id="navHome" class="btn btn-ghost btn-sm">Modules</button>
+        <button id="navDash" class="btn btn-ghost btn-sm">Mon tableau de bord</button>
+        <button id="navLogout" class="btn btn-ghost btn-sm">Changer d'élève</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <noscript><div class="card">Cette application nécessite JavaScript.</div></noscript>
+  </main>
+
+  <footer class="footer">
+    <span>Arrimé au PFEQ et à la PDA — Mathématique, 2<sup>e</sup> secondaire</span>
+    <a href="enseignant.html" class="teacher-link">Espace enseignant</a>
+  </footer>
+
+  <script type="module" src="js/app.js?v=2026-12-01.1"></script>
+</body>
+</html>
