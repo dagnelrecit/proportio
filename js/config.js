@@ -12,8 +12,8 @@ export const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyqk6z
 // Hub d'entraînement (connexion unique pour toutes les applications).
 // HUB_URL : adresse du hub (ex. "https://VOTRE-COMPTE.github.io/hub-eleves/"); vide = pas de hub.
 // HUB_OBLIGATOIRE : true = la connexion se fait seulement par le hub (à activer quand tous les groupes y sont passés).
-export const HUB_URL = "";
-export const HUB_OBLIGATOIRE = false;
+export const HUB_URL = "https://dagnelrecit.github.io/hub-eleves/";
+export const HUB_OBLIGATOIRE = true;
 
 export const CONFIG = {
   QUESTIONS_PAR_SERIE: 10,   // choix proposé par défaut (5, 10, 15 ou 20)
